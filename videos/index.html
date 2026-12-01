@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090b0d" />
+    <title>Raahim Alavi — Video Editing Portfolio</title>
+    <meta name="description" content="Short-form commercial reels, product showcases, motion graphics, and After Effects breakdowns edited by Raahim Alavi." />
+    <link rel="icon" type="image/png" href="/raahimlogo.png" />
+    <link rel="canonical" href="https://raahim.me/editing" />
+    <meta http-equiv="refresh" content="0; url=/?app=videos" />
+    <style>
+      html, body {
+        margin: 0;
+        height: 100%;
+        display: grid;
+        place-items: center;
+        background: #090b0d;
+        color: #f1f3ef;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 12px;
+      }
+      a { color: #c8ff64; }
+    </style>
+    <script>
+      var params = new URLSearchParams(window.location.search)
+      var video = params.get('video')
+      var target = '/?app=videos' + (video ? '&video=' + encodeURIComponent(video) : '') + window.location.hash
+      window.location.replace(target)
+    </script>
+  </head>
+  <body>
+    <p>Opening video editing portfolio... <a href="/?app=videos">Continue</a></p>
+  </body>
+</html>
